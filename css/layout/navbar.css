@@ -47,3 +47,23 @@
 .navbar__toggle:checked~.navbar__menu {
     max-height: 300px;
 }
+
+@media screen and (min-width: 768px) {
+    .navbar__hamburger {
+        display: none;
+    }
+
+    .navbar__menu {
+        position: static;
+        max-height: none;
+        flex-direction: row;
+        background: transparent;
+        width: auto;
+        gap: var(--spacing-md);
+    }
+
+    .navbar__menu a {
+        padding: var(--spacing-sm) var(--spacing-md);
+        border-radius: var(--radius-md);
+    }
+}
