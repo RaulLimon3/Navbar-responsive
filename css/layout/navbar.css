@@ -1,0 +1,49 @@
+.navbar__logo {
+    color: var(--color-primary);
+    font-size: 1.125rem;
+}
+
+.navbar__logo h1 {
+    font-weight: bold;
+}
+
+/* Navbar mobil */
+
+.navbar__toggle {
+    display: none;
+}
+
+.navbar__hamburger {
+    font-size: 1.5rem;
+    color: var(--color-dark);
+    cursor: pointer;
+}
+
+.navbar__menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--color-hover);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: var(--spacing-sm);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.navbar__menu a {
+    padding: var(--spacing-sm);
+    color: var(--color-dark);
+    font-weight: bold;
+}
+
+.navbar__menu a:hover {
+    background: var(--color-light);
+}
+
+.navbar__toggle:checked~.navbar__menu {
+    max-height: 300px;
+}
