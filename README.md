@@ -71,6 +71,14 @@ It consists of a fully responsive navigation bar built using **HTML and CSS only
 
 ---
 
+
+## 📸 Preview
+
+![Navbar Preview desktop](./assets/preview-desktop.png)
+![Navbar Preview mobil](./assets/preview-mobil.png)
+
+---
+
 ## 📌 Future Improvements
 
 - Animate hamburger icon
