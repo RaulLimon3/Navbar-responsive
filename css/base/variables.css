@@ -1,0 +1,40 @@
+:root {
+    /* 🎨 Colores */
+    --color-primary: #2f6f4e;
+    --color-dark: #1a1a1a;
+    --color-light: #ffffff;
+    --color-gray: #f5f5f5;
+
+    /* 📏 Espaciado */
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 2rem;
+
+    /* 🔲 Bordes */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+
+    /* 🌫 Sombras */
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    /* ⚡ Transiciones */
+    --transition-fast: 0.3s ease;
+
+    /* 📐 Contenedor */
+    --container-width: 1200px;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    padding: var(--spacing-sm);
+}
+
+.navbar {
+    width: 90%;
+    max-width: var(--container-width);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
